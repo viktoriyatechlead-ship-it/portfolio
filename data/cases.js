@@ -40,7 +40,7 @@ window.PORTFOLIO_DATA = {
         ru: 'Написать в Telegram',
         en: 'Message on Telegram',
       },
-      url: 'https://t.me/It_PM',
+      url: 'https://t.me/ViktoriyaTech',
       secondaryLabel: {
         ru: 'GitHub',
         en: 'GitHub',
